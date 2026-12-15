@@ -1,0 +1,21 @@
+{
+    "name": "Restaurant POS",
+    "short_name": "POS",
+    "description": "Billing, KOTs, menu and day end for your restaurant.",
+    "start_url": "/pos",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#1f2937",
+    "theme_color": "#0f766e",
+    "icons": [
+        { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ],
+    "shortcuts": [
+        { "name": "Billing screen", "url": "/pos", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+        { "name": "Orders", "url": "/billing/orders", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+        { "name": "Day end", "url": "/billing/day", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+    ]
+}

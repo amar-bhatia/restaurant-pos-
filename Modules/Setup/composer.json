@@ -1,0 +1,29 @@
+{
+    "name": "restaurant-pos/setup",
+    "description": "",
+    "authors": [
+        {
+            "name": "Restaurant POS contributors"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Setup\\": "app/",
+            "Modules\\Setup\\Database\\Factories\\": "database/factories/",
+            "Modules\\Setup\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Setup\\Tests\\": "tests/"
+        }
+    }
+}
